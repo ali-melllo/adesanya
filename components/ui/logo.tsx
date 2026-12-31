@@ -14,7 +14,7 @@ export function Logo({ className }: { className?: string }) {
         height={100}
         alt={"adesanya"}
         src={"/images/icons/logo.webp"}
-        className="h-14 w-36 md:w-48 md:-translate-x-2 md:h-20"
+        className="h-14 w-38 md:w-48 md:-translate-x-2 md:h-20"
       />
     </Link>
   );

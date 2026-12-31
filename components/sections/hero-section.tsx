@@ -17,7 +17,7 @@ export function HeroSection() {
               <span className="size-2 animate-pulse rounded-full bg-white" aria-hidden="true" />Your Digital Lifestyle in one place
             </p>
           </Reveal>
-          <Reveal delay={0.08}><h1 id="hero-title" className="font-display text-4xl font-black leading-[1.02] md:text-6xl">Buy &amp; Sell Verified Accounts and Gift Cards</h1></Reveal>
+          <Reveal delay={0.08}><h1 id="hero-title" className="font-display text-3xl font-black leading-[1.02] md:text-6xl">Buy &amp; Sell Verified Accounts and Gift Cards</h1></Reveal>
           <Reveal delay={0.16}>
             <p className="mx-auto mb-6 mt-4 max-w-sm text-sm font-medium opacity-90 md:mx-0">Buy your favorite account or gift card worldwide using cryptocurrency. <Link className="underline" href="/faq">Learn more</Link></p>
             <div className="flex justify-center gap-3 md:justify-start">
