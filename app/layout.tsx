@@ -24,11 +24,11 @@ export const metadata: Metadata = {
   icons: {
     icon: [
       {
-        url: "/images/icons/logo-char-bg.png",
+        url: "/images/mascot/mascot.webp",
         type: "image/png",
       },
     ],
-    apple: "/images/icons/logo-char-bg.png",
+    apple: "/images/mascot/mascot.webp",
   },
 };
 
